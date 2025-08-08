@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta de Amor para Myllena</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: linear-gradient(135deg, #fbd3e9 0%, #bb377d 100%);
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', 'Arial', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .carta {
+      background: rgba(255,255,255,0.95);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(187,55,125,0.15);
+      padding: 40px 30px;
+      max-width: 400px;
+      text-align: center;
+      position: relative;
+      animation: fadein 1.5s;
+    }
+    @keyframes fadein {
+      from { opacity: 0; transform: translateY(40px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .carta h1 {
+      color: #bb377d;
+      font-size: 2.3em;
+      margin-bottom: 12px;
+      font-family: 'Dancing Script', cursive, serif;
+    }
+    .carta p {
+      color: #444;
+      font-size: 1.15em;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+    .assinatura {
+      color: #bb377d;
+      font-size: 1.05em;
+      margin-top: 18px;
+      font-family: 'Dancing Script', cursive, serif;
+    }
+    .heart {
+      font-size: 2.2em;
+      color: #e63946;
+      animation: heartbeat 1.2s infinite;
+      margin-bottom: 10px;
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1);}
+      10%, 30% { transform: scale(1.2);}
+      20%, 40% { transform: scale(1);}
+    }
+    /* Mobile */
+    @media (max-width: 480px) {
+      .carta {
+        padding: 25px 10px;
+        max-width: 95vw;
+      }
+      .carta h1 {
+        font-size: 1.6em;
+      }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="carta">
+    <div class="heart">♥</div>
+    <h1>Para Myllena</h1>
+    <p>
+      Meu amor,<br><br>
+      Desde que você entrou na minha vida, tudo ganhou cor, sentido e leveza. Cada sorriso seu ilumina meus dias, cada abraço me faz sentir em casa. <br><br>
+      Quero que saiba o quanto você é especial para mim. Seu carinho, sua beleza, sua alegria e seu jeito único me conquistam cada vez mais. 
+      <br><br>
+      Obrigado por ser minha companheira, minha inspiração e meu motivo de felicidade. Eu te admiro, te respeito e te amo mais do que consigo expressar em palavras.<br><br>
+      Que possamos escrever juntos uma linda história, cheia de amor, cumplicidade e sonhos realizados.<br>
+      <br>
+      Para sempre seu,
+    </p>
+    <div class="assinatura">
+      Werik
+    </div>
+  </div>
+</body>
+</html>
